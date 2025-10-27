@@ -12,7 +12,7 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       title: "Latihan Container",
       debugShowCheckedModeBanner: false,
-      home: MyHome();
+      home: MyHome(),
     );
   }
 }
@@ -22,6 +22,11 @@ class MyHome extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const Placeholder();
+    return Scaffold(
+      appBar: AppBar(
+        backgroundColor: Colors.cyan,
+        title: Text("HomePage"),
+      ),
+    );
   }
 }
